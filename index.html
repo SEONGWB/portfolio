@@ -173,6 +173,8 @@
 
   .screens-label { margin: 44px 0 16px; font-family: var(--serif); font-weight: 900; font-size: 17px; color: var(--ink); display: flex; gap: 14px; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 18px; }
   .screens-label span { font-family: var(--sans); letter-spacing: 0; text-transform: none; color: var(--muted); font-size: 13px; }
+  .tabs.screens figure.fig > a { background: #fff; }
+  .tabs.screens figure.fig img { max-height: 620px; object-fit: contain; }
   .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .gallery figure.fig > a { border: none; border-radius: 8px; box-shadow: 0 10px 30px -14px rgba(0,0,0,.35); }
   .gallery figure.fig > a::after { content: none; }
@@ -525,19 +527,11 @@
       <p>저는 조장으로서 이 변환을 맡는 AI 엔진 7개 모듈의 경계와 인터페이스를 설계했습니다. 코드 생성과 최적화, 공통 데이터 모델, 역변환은 직접 구현했고, 오류 검사와 전처리는 설계해서 팀원에게 넘겨 병렬로 개발했습니다.</p>
     </div>
 
-    <h3 class="sub-h">시스템 구성도 · 화면</h3>
+    <h3 class="sub-h">시스템 구성도</h3>
     <figure class="fig wide">
       <a href="assets/diagrams/ark-overview.svg"><img src="assets/diagrams/ark-overview.svg" alt="ArkBlock 전체 구성도: 클라이언트, 파일 서버, API 서버, ArkManager와 코어 라이브러리, Docker 컨테이너" width="1400" height="830" loading="lazy"></a>
       <figcaption><b>그림</b> API 서버의 컨트롤러는 ArkManager 하나만 호출하고, ArkManager가 코어 모듈들을 묶습니다. 생성된 코드는 Docker 컨테이너에서 학습·최적화되고, 진행 상황은 유닉스 소켓으로 돌아옵니다.</figcaption>
     </figure>
-    <div class="screens-label wide">실제 화면 <span>구성도의 클라이언트가 이렇게 동작합니다</span></div>
-    <div class="gallery wide">
-      <figure class="fig"><a href="assets/screens/ark-ui-editor.png"><img src="assets/screens/ark-ui-editor.png" alt="노드 편집 메인 화면" loading="lazy"></a><figcaption><b>메인 캔버스</b> 노드를 연결해 모델을 설계합니다.</figcaption></figure>
-      <figure class="fig"><a href="assets/screens/ark-ui-code.png"><img src="assets/screens/ark-ui-code.png" alt="생성된 모델 코드 화면" loading="lazy"></a><figcaption><b>모델 코드</b> 엔진이 생성한 Keras 코드</figcaption></figure>
-      <figure class="fig"><a href="assets/screens/ark-ui-optimize.png"><img src="assets/screens/ark-ui-optimize.png" alt="모델 최적화 화면" loading="lazy"></a><figcaption><b>최적화</b> Optuna 자동 튜닝</figcaption></figure>
-      <figure class="fig"><a href="assets/screens/ark-ui-result.png"><img src="assets/screens/ark-ui-result.png" alt="학습 결과 화면" loading="lazy"></a><figcaption><b>학습 결과</b> 손실과 정확도 확인</figcaption></figure>
-      <figure class="fig"><a href="assets/screens/ark-ui-home.png"><img src="assets/screens/ark-ui-home.png" alt="ArkBlock 홈페이지" loading="lazy"></a><figcaption><b>홈페이지</b> 서비스 소개</figcaption></figure>
-    </div>
 
     <h3 class="sub-h">엔진 모듈 설계</h3>
     <p class="lead">7개 모듈 중 <b>ArkManager · CodeGenerator · BlockGenerator · BlockOptimizer · BlockData</b>는 직접 구현하고, 오류 검사와 전처리는 설계해서 팀원에게 넘겼습니다.</p>
@@ -593,6 +587,37 @@
       </tbody>
     </table>
 
+
+    <h3 class="sub-h">화면</h3>
+    <div class="tabs screens">
+      <div class="tab-bar">
+        <button class="on">메인 캔버스</button>
+        <button>모델 코드</button>
+        <button>최적화</button>
+        <button>학습 결과</button>
+        <button>홈페이지</button>
+      </div>
+      <figure class="fig on">
+        <a href="assets/screens/ark-ui-editor.png"><img src="assets/screens/ark-ui-editor.png" alt="노드 편집 메인 화면" loading="lazy"></a>
+        <figcaption><b>그림</b> 메인 캔버스 — 노드를 연결해 모델을 설계합니다.</figcaption>
+      </figure>
+      <figure class="fig">
+        <a href="assets/screens/ark-ui-code.png"><img src="assets/screens/ark-ui-code.png" alt="생성된 모델 코드 화면" loading="lazy"></a>
+        <figcaption><b>그림</b> 모델 코드 — 엔진이 생성한 Keras 코드</figcaption>
+      </figure>
+      <figure class="fig">
+        <a href="assets/screens/ark-ui-optimize.png"><img src="assets/screens/ark-ui-optimize.png" alt="모델 최적화 화면" loading="lazy"></a>
+        <figcaption><b>그림</b> 최적화 — Optuna 자동 튜닝</figcaption>
+      </figure>
+      <figure class="fig">
+        <a href="assets/screens/ark-ui-result.png"><img src="assets/screens/ark-ui-result.png" alt="학습 결과 화면" loading="lazy"></a>
+        <figcaption><b>그림</b> 학습 결과 — 손실과 정확도 확인</figcaption>
+      </figure>
+      <figure class="fig">
+        <a href="assets/screens/ark-ui-home.png"><img src="assets/screens/ark-ui-home.png" alt="ArkBlock 홈페이지" loading="lazy"></a>
+        <figcaption><b>그림</b> 홈페이지 — 서비스 소개</figcaption>
+      </figure>
+    </div>
 
   </div>
 </section>
