@@ -411,8 +411,8 @@
 
     <h3 class="sub-h">전체 아키텍처</h3>
     <figure class="fig wide">
-      <a href="assets/diagrams/rag-architecture.svg"><img src="assets/diagrams/rag-architecture.svg" alt="RAG 시스템 전체 아키텍처: RagRouter, TaskController, TaskExecutor, RAG Module, Parsers, DB Manager, 외부 LLM" width="1400" height="1010"></a>
-      <figcaption><b>그림</b> RagRouter가 요청을 받아 TaskController가 작업을 조립하고, TaskExecutor의 스레드가 RAG 모듈·파서·DB·외부 LLM을 호출합니다. 외부 LLM 스트림은 클라이언트로 바로 돌려보냅니다.<span class="who">설계 · 본인</span></figcaption>
+      <a href="assets/diagrams/rag-architecture.svg"><img src="assets/diagrams/rag-architecture.svg" alt="RAG 시스템 전체 아키텍처: 사용자 → RagRouter → TC Queue → TaskController → TE Queue → TaskExecutor → 기능 모듈, 결과와 스트림은 큐로 RagRouter에 돌아옴" width="1300" height="790"></a>
+      <figcaption><b>그림</b> 요청은 큐를 거쳐 TaskController가 작업 체인으로 조립하고, TaskExecutor가 필요한 모듈을 호출합니다. 최종 결과는 Result Queue, 답변 조각과 처리 단계는 Stream Queue로 RagRouter에 돌아옵니다.<span class="who">설계 · 본인</span></figcaption>
     </figure>
 
     <h3 class="sub-h">핵심 · TC/TE 파이프라인 엔진</h3>
