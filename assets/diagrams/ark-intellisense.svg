@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" width="1300" height="720" role="img"><defs><marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1c1b18"/></marker><marker id="s-ink" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1c1b18"/></marker><marker id="a-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c4471d"/></marker><marker id="s-acc" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c4471d"/></marker><marker id="a-grn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#234b3f"/></marker><marker id="s-grn" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#234b3f"/></marker><marker id="a-blu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2f5d8a"/></marker><marker id="s-blu" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2f5d8a"/></marker><marker id="a-pur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b4f8a"/></marker><marker id="s-pur" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b4f8a"/></marker><marker id="a-gld" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a8790f"/></marker><marker id="s-gld" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a8790f"/></marker><marker id="a-faint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a29d91"/></marker><marker id="s-faint" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a29d91"/></marker><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b675d"/></marker><marker id="s-muted" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b675d"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.3"/></marker><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#e6e0d2"/></pattern></defs><rect width="100%" height="100%" fill="#fffdf8"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<g transform="translate(0,0)"><path d="M1110.0,327.0 L1110.0,440.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M735.0,283.0 L735.0,405.0 L1110.0,405.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M860.0,327.0 L860.0,520.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M700.0,283.0 L700.0,520.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M500.0,283.0 L500.0,430.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M180.0,551.0 L180.0,610.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M220.0,400.0 L220.0,440.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M125.0,400.0 L315.0,400.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M315.0,302.0 L315.0,400.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M125.0,250.0 L125.0,400.0" fill="none" stroke="#1c1b18" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M990.0,185.0 L990.0,220.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M585.0,185.0 L585.0,220.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M315.0,185.0 L315.0,220.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M125.0,185.0 L125.0,220.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M125.0,185.0 L990.0,185.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M650.0,137.0 L650.0,185.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M480.0,75.0 L360.0,70.0" fill="none" stroke="#1c1b18" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<rect x="480" y="30" width="340" height="107" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M480,35 a5,5 0 0 1 5,-5 h330 a5,5 0 0 1 5,5 v25 h-340 z" fill="#1c1b18" stroke="#1c1b18" stroke-width="1.4"/>
+<line x1="480" x2="820" y1="103" y2="103" stroke="#d8d2c4" stroke-width="1"/>
+<rect x="60" y="40" width="300" height="63" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M60,45 a5,5 0 0 1 5,-5 h290 a5,5 0 0 1 5,5 v25 h-300 z" fill="#2f5d8a" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="40" y="220" width="170" height="30" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M40,225 a5,5 0 0 1 5,-5 h160 a5,5 0 0 1 5,5 v25 h-170 z" fill="#f3efe6" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="230" y="220" width="170" height="82" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M230,225 a5,5 0 0 1 5,-5 h160 a5,5 0 0 1 5,5 v25 h-170 z" fill="#f3efe6" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="420" y="220" width="330" height="63" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M420,225 a5,5 0 0 1 5,-5 h320 a5,5 0 0 1 5,5 v25 h-330 z" fill="#f3efe6" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="800" y="220" width="380" height="107" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M800,225 a5,5 0 0 1 5,-5 h370 a5,5 0 0 1 5,5 v25 h-380 z" fill="#f3efe6" stroke="#1c1b18" stroke-width="1.4"/>
+<line x1="800" x2="1180" y1="274" y2="274" stroke="#d8d2c4" stroke-width="1"/>
+<rect x="60" y="440" width="320" height="111" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M60,445 a5,5 0 0 1 5,-5 h310 a5,5 0 0 1 5,5 v35 h-320 z" fill="#c4471d" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="80" y="610" width="200" height="73" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M80,615 a5,5 0 0 1 5,-5 h190 a5,5 0 0 1 5,5 v35 h-200 z" fill="#234b3f" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="430" y="430" width="220" height="111" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M430,435 a5,5 0 0 1 5,-5 h210 a5,5 0 0 1 5,5 v35 h-220 z" fill="#234b3f" stroke="#1c1b18" stroke-width="1.4"/>
+<rect x="690" y="520" width="220" height="36" rx="18.0" fill="#fbe9df" stroke="#c4471d" stroke-width="1.5"/>
+<rect x="970" y="440" width="280" height="98" rx="5" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.4"/>
+<path d="M970,445 a5,5 0 0 1 5,-5 h270 a5,5 0 0 1 5,5 v35 h-280 z" fill="#c4471d" stroke="#1c1b18" stroke-width="1.4"/>
+<line x1="970" x2="1250" y1="504" y2="504" stroke="#d8d2c4" stroke-width="1"/>
+<text x="650.0" y="45.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">ErrorManager</text>
+<text x="492.0" y="74.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">- errors : List&lt;ModelError&gt;</text>
+<text x="492.0" y="93.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">- modelConfig : ModelConfig</text>
+<text x="492.0" y="118.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#1c1b18" text-anchor="start" dominant-baseline="central">+ errorCheck() : ModelErrors</text>
+<text x="210.0" y="55.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">ModelErrors</text>
+<text x="72.0" y="84.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ modelErrors : List&lt;ModelError&gt;</text>
+<text x="125.0" y="235.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">ValueError</text>
+<text x="315.0" y="235.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">DimensionError</text>
+<text x="242.0" y="264.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ inputTensor : int</text>
+<text x="242.0" y="283.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ outputTensor : int</text>
+<text x="585.0" y="235.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">DimensionErrorChecker</text>
+<text x="432.0" y="264.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">- layers : List&lt;LayerConfig&gt;</text>
+<text x="990.0" y="235.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">ValueErrorChecker</text>
+<text x="812.0" y="264.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">- layers : List&lt;LayerConfig&gt;</text>
+<text x="812.0" y="289.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#1c1b18" text-anchor="start" dominant-baseline="central">- conv1d·2d·3dWork(args, shape) : bool</text>
+<text x="812.0" y="308.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#1c1b18" text-anchor="start" dominant-baseline="central">- maxPool1d·2d·3dWork(args, shape) : bool</text>
+<text x="220.0" y="452.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle" dominant-baseline="central">«base»</text>
+<text x="220.0" y="467.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">ModelError</text>
+<text x="72.0" y="494.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ type : ModelErrorType</text>
+<text x="72.0" y="513.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ blockId : int</text>
+<text x="72.0" y="532.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">+ message : String</text>
+<text x="180.0" y="622.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle" dominant-baseline="central">«enum»</text>
+<text x="180.0" y="637.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">ModelErrorType</text>
+<text x="92.0" y="664.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">DimensionError · ValueError</text>
+<text x="540.0" y="442.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle" dominant-baseline="central">«enum»</text>
+<text x="540.0" y="457.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">LayerDimensionType</text>
+<text x="442.0" y="484.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">Input · Dense · Flatten</text>
+<text x="442.0" y="503.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">Conv1D ~ 3D</text>
+<text x="442.0" y="522.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central">MaxPooling1D ~ 3D</text>
+<text x="800.0" y="538.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="500" fill="#3a3832" text-anchor="middle" dominant-baseline="central">modeldto.LayerConfig</text>
+<text x="1110.0" y="452.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle" dominant-baseline="central">«abstract»</text>
+<text x="1110.0" y="467.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">ModelErrorChecker</text>
+<text x="982.0" y="494.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#3a3832" text-anchor="start" dominant-baseline="central"># message : String</text>
+<text x="982.0" y="519.0" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="400" fill="#1c1b18" text-anchor="start" dominant-baseline="central">+ check() : ModelError</text>
+<text x="40.0" y="700.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12.5" font-weight="400" fill="#6b675d" text-anchor="start" dominant-baseline="central" font-style="italic">블록을 잇는 순간 차원 불일치 · 값 오류를 블록 단위(blockId)로 돌려줌 → 학습 전에 잘못된 연결을 막는다</text></g>
+</svg>

@@ -136,19 +136,45 @@
   /* 그림 */
   body { counter-reset: fig; }
   figure.fig { counter-increment: fig; margin: 0; }
-  figure.fig a { display: block; background: #fff; padding: 22px; border: 1px solid var(--rule); cursor: zoom-in; transition: border-color .15s; }
-  figure.fig.dark a { background: #141414; border-color: #141414; }
-  figure.fig a:hover { border-color: var(--accent); }
-  figure.fig img { margin: 0 auto; max-height: 640px; object-fit: contain; }
-  figure.fig figcaption { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; padding: 12px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+  figure.fig > a { position: relative; display: block; background: #fffdf8; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; cursor: zoom-in; transition: border-color .2s, box-shadow .2s; box-shadow: 0 1px 0 rgba(0,0,0,.03); }
+  figure.fig > a:hover { border-color: var(--ink); box-shadow: 0 18px 40px -24px rgba(0,0,0,.35); }
+  figure.fig > a::after { content: "↗ 크게 보기"; position: absolute; right: 12px; top: 12px; font-family: var(--mono); font-size: 11px; color: #fff; background: var(--ink); padding: 4px 10px; border-radius: 999px; opacity: 0; transform: translateY(-4px); transition: .2s; }
+  figure.fig > a:hover::after { opacity: 1; transform: none; }
+  figure.fig img { width: 100%; height: auto; margin: 0 auto; }
+  figure.fig figcaption { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; padding: 14px 2px 0; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
   figure.fig figcaption::before { content: "Fig. " counter(fig); grid-row: span 2; font-family: var(--serif); font-weight: 900; font-style: italic; color: var(--ink); white-space: nowrap; }
   figure.fig figcaption b { display: none; }
   figure.fig figcaption .who { grid-column: 2; font-family: var(--mono); font-size: 11px; color: var(--accent); }
-  .figs-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 24px; }
-  .figs-2 figure.fig img { max-height: 320px; }
+  /* 넓은 그림은 본문 폭 밖으로 */
+  .wide { position: relative; left: 50%; transform: translateX(-50%); width: min(1180px, calc(100vw - var(--side) - 64px)); }
+
+  /* 탭으로 묶은 그림 */
+  .tabs { counter-increment: fig; margin-top: 26px; }
+  .tabs figure.fig { counter-increment: none; display: none; animation: fade .25s ease; }
+  .tabs figure.fig.on { display: block; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .tab-bar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tab-bar button { font: inherit; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1.5px solid var(--rule); border-radius: 999px; background: transparent; color: var(--ink-2); cursor: pointer; transition: .15s; }
+  .tab-bar button small { font-family: var(--mono); font-size: 10.5px; font-weight: 500; color: var(--faint); }
+  .tab-bar button:hover { border-color: var(--ink); }
+  .tab-bar button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .tab-bar button.on small { color: #c9c4b8; }
+  .tab-bar button .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  .tab-bar button .dot.team { background: transparent; border: 1.5px solid var(--accent); }
+  .tab-legend { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .tab-legend i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: 1px; }
+  .tab-legend i.team { background: transparent; border: 1.5px solid var(--accent); }
+
+  /* 라이트박스 */
+  .lb { position: fixed; inset: 0; z-index: 100; background: rgba(20,19,17,.92); display: none; place-items: center; padding: 28px; cursor: zoom-out; }
+  .lb.show { display: grid; }
+  .lb img { max-width: 100%; max-height: calc(100vh - 56px); background: #fffdf8; border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  .lb .x { position: fixed; top: 16px; right: 20px; color: #fff; font-size: 13px; font-family: var(--mono); opacity: .8; }
+
   .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .gallery figure.fig a { padding: 0; border: none; box-shadow: 0 10px 30px -14px rgba(0,0,0,.35); }
-  .gallery figure.fig img { max-height: none; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+  .gallery figure.fig > a { border: none; border-radius: 8px; box-shadow: 0 10px 30px -14px rgba(0,0,0,.35); }
+  .gallery figure.fig > a::after { content: none; }
+  .gallery figure.fig img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
   .gallery figure.fig figcaption::before { content: none; }
   .gallery figure.fig figcaption { display: block; }
   .gallery figure.fig figcaption b { display: inline; color: var(--ink); margin-right: 6px; font-family: var(--serif); }
@@ -226,7 +252,12 @@
     .progress { top: 0; left: 0; height: 3px; width: var(--p, 0); }
     .wrap { padding: 0 22px; }
     .hero { padding: 56px 0 56px; }
-    .hero-grid, .record, .figs-2, .principles, .notes { grid-template-columns: 1fr; }
+    .hero-grid, .record, .principles, .notes { grid-template-columns: 1fr; }
+    .wide { left: 0; transform: none; width: 100%; }
+    .lb { place-items: start; overflow: auto; padding: 56px 12px 12px; }
+    .lb img { max-width: none; max-height: none; width: 1200px; }
+    .tab-bar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -22px 14px; padding: 0 22px; }
+    .tab-bar button { white-space: nowrap; }
     .prose2 { columns: 1; }
     .gallery { grid-template-columns: 1fr 1fr; }
     .flow { flex-direction: column; align-items: stretch; }
@@ -256,7 +287,6 @@
     .rec { grid-template-columns: 1fr; gap: 2px; }
     .gallery { grid-template-columns: 1fr; }
     .gallery figure.fig:first-child { grid-column: auto; grid-row: auto; }
-    figure.fig a { padding: 12px; }
     footer h2 { font-size: 34px; }
   }
 </style>
@@ -376,9 +406,9 @@
     </div>
 
     <h3 class="sub-h">전체 아키텍처</h3>
-    <figure class="fig">
-      <a href="assets/rag-architecture.webp" target="_blank" rel="noopener"><img src="assets/rag-architecture.webp" alt="RAG 시스템 전체 아키텍처: RagRouter, TaskController, TaskExecutor, RAG Module, Parsers, DB Manager, 외부 LLM" loading="lazy"></a>
-      <figcaption><b>그림 1.</b> RagRouter가 요청을 받아 TaskController가 작업을 조립하고, TaskExecutor의 스레드가 RAG 모듈·파서·DB·외부 LLM을 호출합니다. 외부 LLM 스트림은 클라이언트로 바로 돌려보냅니다.<span class="who">설계 · 본인</span></figcaption>
+    <figure class="fig wide">
+      <a href="assets/diagrams/rag-architecture.svg"><img src="assets/diagrams/rag-architecture.svg" alt="RAG 시스템 전체 아키텍처: RagRouter, TaskController, TaskExecutor, RAG Module, Parsers, DB Manager, 외부 LLM" width="1400" height="1010"></a>
+      <figcaption><b>그림</b> RagRouter가 요청을 받아 TaskController가 작업을 조립하고, TaskExecutor의 스레드가 RAG 모듈·파서·DB·외부 LLM을 호출합니다. 외부 LLM 스트림은 클라이언트로 바로 돌려보냅니다.<span class="who">설계 · 본인</span></figcaption>
     </figure>
 
     <h3 class="sub-h">핵심 · TC/TE 파이프라인 엔진</h3>
@@ -445,20 +475,25 @@
         <tr><td>검색 품질</td><td><del>top-k=7인데 쓸 만한 근거는 4~5개</del></td><td><b>임베딩 모델 2개로 2단계 검색</b> → 대문단으로 영역 2~3개를 고르고 그 안에서 세부 청크 검색</td></tr>
       </tbody>
     </table>
-    <div class="figs-2" style="margin-top:18px">
-      <figure class="fig">
-        <a href="assets/rag-tcte-redis.png" target="_blank" rel="noopener"><img src="assets/rag-tcte-redis.png" alt="Redis 상태 관리를 더한 TC/TE 개선 설계" loading="lazy"></a>
-        <figcaption><b>그림 2.</b> MessageController가 Redis에 상태를 기록하고 재시도 이벤트를 보냅니다. 이후 Inbox/Outbox 패턴으로 강화했습니다.<span class="who">설계 · 본인</span></figcaption>
+    <div class="tabs">
+      <div class="tab-bar">
+        <button class="on">요청 유실<small>Redis 상태</small></button>
+        <button>병목 · 확장<small>scale-out</small></button>
+        <button>검색 품질<small>2단계 검색</small></button>
+      </div>
+      <figure class="fig on">
+        <a href="assets/diagrams/rag-tcte-redis.svg"><img src="assets/diagrams/rag-tcte-redis.svg" alt="Redis 상태 관리를 더한 TC/TE 개선 설계" width="940" height="640" loading="lazy"></a>
+        <figcaption><b>그림</b> MessageController가 요청 상태를 Redis에 남기고, 멈춘 요청에는 재시도 이벤트를 보냅니다. 이후 Inbox/Outbox 패턴으로 보강했습니다.<span class="who">설계 · 본인</span></figcaption>
       </figure>
       <figure class="fig">
-        <a href="assets/rag-scaleout.png" target="_blank" rel="noopener"><img src="assets/rag-scaleout.png" alt="서비스별 Router-TC-TE와 공유 임베딩 모델 풀" loading="lazy"></a>
-        <figcaption><b>그림 3.</b> 서비스마다 Router-TC-TE를 두고, 임베딩 모델은 LB 뒤 풀로 분리해 따로 확장합니다.<span class="who">설계 · 본인</span></figcaption>
+        <a href="assets/diagrams/rag-scaleout.svg"><img src="assets/diagrams/rag-scaleout.svg" alt="서비스별 Router-TC-TE와 공유 임베딩 모델 풀" width="900" height="560" loading="lazy"></a>
+        <figcaption><b>그림</b> 서비스마다 Router-TC-TE를 따로 두고, GPU를 쓰는 임베딩 모델만 LB 뒤 풀로 분리해 독립적으로 늘립니다.<span class="who">설계 · 본인</span></figcaption>
+      </figure>
+      <figure class="fig">
+        <a href="assets/diagrams/rag-chunking-proposal.svg"><img src="assets/diagrams/rag-chunking-proposal.svg" alt="두 임베딩 모델을 쓰는 2단계 검색 제안" width="1000" height="600" loading="lazy"></a>
+        <figcaption><b>그림</b> 대문단은 대형 임베딩 모델, 세부 청크는 일반 임베딩 모델로 저장해 부모-자식으로 잇습니다. 검색은 영역을 먼저 고르고 그 안에서만 유사도를 봅니다.<span class="who">설계 · 본인</span></figcaption>
       </figure>
     </div>
-    <figure class="fig" style="margin-top:18px">
-      <a href="assets/rag-chunking-proposal.png" target="_blank" rel="noopener"><img src="assets/rag-chunking-proposal.png" alt="두 임베딩 모델을 쓰는 2단계 검색 제안" loading="lazy" style="max-height:420px"></a>
-      <figcaption><b>그림 4.</b> 대문단은 대형 임베딩 모델, 세부 청크는 일반 임베딩 모델로 저장하고 부모-자식으로 매핑합니다. 검색할 때는 영역을 먼저 고르고 그 안에서 유사도로 근거를 고릅니다.<span class="who">설계 · 본인</span></figcaption>
-    </figure>
 
   </div>
 </section>
@@ -489,39 +524,41 @@
     </div>
 
     <h3 class="sub-h">시스템 구성도</h3>
-    <figure class="fig">
-      <a href="assets/ark-overview.png" target="_blank" rel="noopener"><img src="assets/ark-overview.png" alt="ArkBlock 전체 구성도: 클라이언트, 파일 서버, API 서버, ArkManager와 Block 모듈" loading="lazy"></a>
-      <figcaption><b>그림 5.</b> API 서버의 컨트롤러는 ArkManager 하나만 호출하고, ArkManager가 Block 모듈들을 묶습니다. 생성된 코드는 컨테이너에서 학습·최적화됩니다.</figcaption>
+    <figure class="fig wide">
+      <a href="assets/diagrams/ark-overview.svg"><img src="assets/diagrams/ark-overview.svg" alt="ArkBlock 전체 구성도: 클라이언트, 파일 서버, API 서버, ArkManager와 코어 라이브러리, Docker 컨테이너" width="1400" height="830" loading="lazy"></a>
+      <figcaption><b>그림</b> API 서버의 컨트롤러는 ArkManager 하나만 호출하고, ArkManager가 코어 모듈들을 묶습니다. 생성된 코드는 Docker 컨테이너에서 학습·최적화되고, 진행 상황은 유닉스 소켓으로 돌아옵니다.</figcaption>
     </figure>
 
     <h3 class="sub-h">엔진 모듈 설계</h3>
-    <table class="t">
-      <thead><tr><th>구분</th><th>모듈</th></tr></thead>
-      <tbody>
-        <tr><td>설계 + 구현</td><td>ArkManager · CodeGenerator · BlockOptimizer · BlockData · BlockGenerator</td></tr>
-        <tr><td>설계 → 팀원 구현</td><td>BlockIntelliSense (모델 오류 검사) · BlockPreprocessor (자동 전처리)</td></tr>
-      </tbody>
-    </table>
-    <div class="figs-2" style="margin-top:18px">
-      <figure class="fig dark">
-        <a href="assets/ark-manager.png" target="_blank" rel="noopener"><img src="assets/ark-manager.png" alt="ArkManager 퍼사드 클래스 다이어그램" loading="lazy"></a>
-        <figcaption><b>그림 6.</b> ArkManager 퍼사드 — 서버는 이 진입점만 알면 됩니다.<span class="who">설계 · 구현</span></figcaption>
+    <p class="lead">7개 모듈 중 <b>ArkManager · CodeGenerator · BlockGenerator · BlockOptimizer · BlockData</b>는 직접 구현하고, 오류 검사와 전처리는 설계해서 팀원에게 넘겼습니다.</p>
+    <div class="tabs">
+      <div class="tab-legend"><span><i></i>설계 + 구현</span><span><i class="team"></i>설계 → 팀원 구현</span></div>
+      <div class="tab-bar">
+        <button class="on"><span class="dot"></span>ArkManager<small>Facade</small></button>
+        <button><span class="dot"></span>CodeGenerator<small>블록 → 코드</small></button>
+        <button><span class="dot"></span>BlockGenerator<small>코드 → 블록</small></button>
+        <button><span class="dot team"></span>IntelliSense<small>오류 검사</small></button>
+        <button><span class="dot team"></span>Preprocessor<small>자동 전처리</small></button>
+      </div>
+      <figure class="fig on">
+        <a href="assets/diagrams/ark-manager.svg"><img src="assets/diagrams/ark-manager.svg" alt="ArkManager 클래스 다이어그램" width="1100" height="420" loading="lazy"></a>
+        <figcaption><b>그림</b> ArkManager 퍼사드 — 서버는 이 진입점 하나만 압니다. 모듈 내부가 바뀌어도 API 서버 코드는 그대로입니다.<span class="who">설계 · 구현</span></figcaption>
       </figure>
-      <figure class="fig dark">
-        <a href="assets/ark-codegen.png" target="_blank" rel="noopener"><img src="assets/ark-codegen.png" alt="CodeGenerator 클래스 다이어그램" loading="lazy"></a>
-        <figcaption><b>그림 7.</b> CodeGenerator — 추상 클래스를 상속한 생성기를 조합해 모델 코드를 만듭니다.<span class="who">설계 · 구현</span></figcaption>
+      <figure class="fig">
+        <a href="assets/diagrams/ark-codegen.svg"><img src="assets/diagrams/ark-codegen.svg" alt="CodeGenerator 클래스 다이어그램" width="1290" height="720" loading="lazy"></a>
+        <figcaption><b>그림</b> CodeGenerator — 추상 클래스를 상속한 생성기 5종을 조합해 Keras 모델 코드를 만듭니다.<span class="who">설계 · 구현</span></figcaption>
       </figure>
-      <figure class="fig dark">
-        <a href="assets/ark-blockgenerator.png" target="_blank" rel="noopener"><img src="assets/ark-blockgenerator.png" alt="BlockGenerator 클래스 다이어그램" loading="lazy"></a>
-        <figcaption><b>그림 8.</b> BlockGenerator — Keras 코드를 다시 블록 JSON으로 되돌립니다.<span class="who">설계 · 구현</span></figcaption>
+      <figure class="fig">
+        <a href="assets/diagrams/ark-blockgenerator.svg"><img src="assets/diagrams/ark-blockgenerator.svg" alt="BlockGenerator 클래스 다이어그램" width="1100" height="520" loading="lazy"></a>
+        <figcaption><b>그림</b> BlockGenerator — 저장된 Keras 코드를 다시 블록 설정으로 되돌려 캔버스에 복원합니다.<span class="who">설계 · 구현</span></figcaption>
       </figure>
-      <figure class="fig dark">
-        <a href="assets/ark-intellisense.png" target="_blank" rel="noopener"><img src="assets/ark-intellisense.png" alt="BlockIntelliSense 클래스 다이어그램" loading="lazy"></a>
-        <figcaption><b>그림 9.</b> BlockIntelliSense — 검사기를 단계별로 나눠 오류를 찾습니다.<span class="who">설계 · 팀원 구현</span></figcaption>
+      <figure class="fig">
+        <a href="assets/diagrams/ark-intellisense.svg"><img src="assets/diagrams/ark-intellisense.svg" alt="IntelliSense 클래스 다이어그램" width="1300" height="720" loading="lazy"></a>
+        <figcaption><b>그림</b> BlockIntelliSense — 차원 · 값 검사기를 나눠 두고, 오류를 블록 단위로 돌려줍니다.<span class="who">설계 → 팀원 구현</span></figcaption>
       </figure>
-      <figure class="fig dark">
-        <a href="assets/ark-preprocess.png" target="_blank" rel="noopener"><img src="assets/ark-preprocess.png" alt="BlockPreprocessor 클래스 다이어그램" loading="lazy"></a>
-        <figcaption><b>그림 10.</b> BlockPreprocessor — 데이터셋마다 전처리기를 바꿔 끼웁니다.<span class="who">설계 · 팀원 구현</span></figcaption>
+      <figure class="fig">
+        <a href="assets/diagrams/ark-preprocess.svg"><img src="assets/diagrams/ark-preprocess.svg" alt="Preprocessor 클래스 다이어그램" width="960" height="660" loading="lazy"></a>
+        <figcaption><b>그림</b> BlockPreprocessor — 데이터셋마다 전처리기를 바꿔 끼웁니다.<span class="who">설계 → 팀원 구현</span></figcaption>
       </figure>
     </div>
 
@@ -548,11 +585,11 @@
 
     <h3 class="sub-h">화면</h3>
     <div class="gallery">
-      <figure class="fig"><a href="assets/ark-ui-editor.png" target="_blank" rel="noopener"><img src="assets/ark-ui-editor.png" alt="노드 편집 메인 화면" loading="lazy"></a><figcaption><b>메인 캔버스</b> 노드를 연결해 모델을 설계합니다.</figcaption></figure>
-      <figure class="fig"><a href="assets/ark-ui-code.png" target="_blank" rel="noopener"><img src="assets/ark-ui-code.png" alt="생성된 모델 코드 화면" loading="lazy"></a><figcaption><b>모델 코드</b> 엔진이 생성한 Keras 코드</figcaption></figure>
-      <figure class="fig"><a href="assets/ark-ui-optimize.png" target="_blank" rel="noopener"><img src="assets/ark-ui-optimize.png" alt="모델 최적화 화면" loading="lazy"></a><figcaption><b>최적화</b> Optuna 자동 튜닝</figcaption></figure>
-      <figure class="fig"><a href="assets/ark-ui-result.png" target="_blank" rel="noopener"><img src="assets/ark-ui-result.png" alt="학습 결과 화면" loading="lazy"></a><figcaption><b>학습 결과</b> 손실과 정확도 확인</figcaption></figure>
-      <figure class="fig"><a href="assets/ark-ui-home.png" target="_blank" rel="noopener"><img src="assets/ark-ui-home.png" alt="ArkBlock 홈페이지" loading="lazy"></a><figcaption><b>홈페이지</b> 서비스 소개</figcaption></figure>
+      <figure class="fig"><a href="assets/screens/ark-ui-editor.png"><img src="assets/screens/ark-ui-editor.png" alt="노드 편집 메인 화면" loading="lazy"></a><figcaption><b>메인 캔버스</b> 노드를 연결해 모델을 설계합니다.</figcaption></figure>
+      <figure class="fig"><a href="assets/screens/ark-ui-code.png"><img src="assets/screens/ark-ui-code.png" alt="생성된 모델 코드 화면" loading="lazy"></a><figcaption><b>모델 코드</b> 엔진이 생성한 Keras 코드</figcaption></figure>
+      <figure class="fig"><a href="assets/screens/ark-ui-optimize.png"><img src="assets/screens/ark-ui-optimize.png" alt="모델 최적화 화면" loading="lazy"></a><figcaption><b>최적화</b> Optuna 자동 튜닝</figcaption></figure>
+      <figure class="fig"><a href="assets/screens/ark-ui-result.png"><img src="assets/screens/ark-ui-result.png" alt="학습 결과 화면" loading="lazy"></a><figcaption><b>학습 결과</b> 손실과 정확도 확인</figcaption></figure>
+      <figure class="fig"><a href="assets/screens/ark-ui-home.png"><img src="assets/screens/ark-ui-home.png" alt="ArkBlock 홈페이지" loading="lazy"></a><figcaption><b>홈페이지</b> 서비스 소개</figcaption></figure>
     </div>
 
   </div>
@@ -603,6 +640,26 @@
     if (cur >= 0) links[cur].scrollIntoView({ block: 'nearest', inline: 'nearest' });
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+</script>
+<div class="lb" role="dialog" aria-label="그림 크게 보기"><span class="x">ESC · 닫기</span><img alt=""></div>
+<script>
+(() => {
+  document.querySelectorAll('.tabs').forEach(t => {
+    const bs = [...t.querySelectorAll('.tab-bar button')], fs = [...t.querySelectorAll('figure.fig')];
+    bs.forEach((b, i) => b.addEventListener('click', () => {
+      bs.forEach((x, k) => x.classList.toggle('on', k === i));
+      fs.forEach((x, k) => x.classList.toggle('on', k === i));
+    }));
+  });
+  const lb = document.querySelector('.lb'), im = lb.querySelector('img');
+  document.querySelectorAll('figure.fig > a').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); im.src = a.getAttribute('href'); im.alt = a.querySelector('img').alt;
+    lb.classList.add('show'); document.body.style.overflow = 'hidden';
+  }));
+  const close = () => { lb.classList.remove('show'); document.body.style.overflow = ''; };
+  lb.addEventListener('click', close);
+  addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 })();
 </script>
 </body>
