@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img"><defs><marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1c1b18"/></marker><marker id="s-ink" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1c1b18"/></marker><marker id="a-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c4471d"/></marker><marker id="s-acc" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c4471d"/></marker><marker id="a-grn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#234b3f"/></marker><marker id="s-grn" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#234b3f"/></marker><marker id="a-blu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2f5d8a"/></marker><marker id="s-blu" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2f5d8a"/></marker><marker id="a-pur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b4f8a"/></marker><marker id="s-pur" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b4f8a"/></marker><marker id="a-gld" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a8790f"/></marker><marker id="s-gld" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a8790f"/></marker><marker id="a-faint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a29d91"/></marker><marker id="s-faint" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#a29d91"/></marker><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b675d"/></marker><marker id="s-muted" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6b675d"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.3"/></marker><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#e6e0d2"/></pattern><marker id="g-blu" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#2f5d8a"/></marker><marker id="g-acc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#c4471d"/></marker></defs><rect width="100%" height="100%" fill="#fffdf8"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<g transform="translate(0,0)"><rect x="25" y="30" width="360" height="370" rx="10" fill="#fffdf8" stroke="#d8d2c4" stroke-width="1.5"/>
+<path d="M161.7,213.0 L94.5,159.2" fill="none" stroke="#2f5d8a" stroke-width="0.98" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M306.5,218.8 L96.5,151.6" fill="none" stroke="#c4471d" stroke-width="2.80" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M155.5,239.2 L88.3,293.0" fill="none" stroke="#c4471d" stroke-width="2.09" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M303.5,231.6 L93.5,298.8" fill="none" stroke="#c4471d" stroke-width="1.70" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M88.3,167.0 L155.5,220.8" fill="none" stroke="#c4471d" stroke-width="1.43" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M94.5,300.8 L161.7,247.0" fill="none" stroke="#2f5d8a" stroke-width="2.28" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M304.0,225.0 L196.0,225.0" fill="none" stroke="#c4471d" stroke-width="0.94" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M93.5,161.2 L303.5,228.4" fill="none" stroke="#2f5d8a" stroke-width="2.15" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M96.5,308.4 L306.5,241.2" fill="none" stroke="#c4471d" stroke-width="1.23" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M196.0,235.0 L304.0,235.0" fill="none" stroke="#c4471d" stroke-width="2.44" opacity=".75" marker-end="url(#g-acc)"/>
+<rect x="420" y="30" width="360" height="370" rx="10" fill="#fffdf8" stroke="#d8d2c4" stroke-width="1.5"/>
+<path d="M556.7,213.0 L489.5,159.2" fill="none" stroke="#c4471d" stroke-width="0.89" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M701.5,218.8 L491.5,151.6" fill="none" stroke="#c4471d" stroke-width="1.75" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M568.6,107.7 L487.9,137.9" fill="none" stroke="#c4471d" stroke-width="0.86" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M583.7,334.4 L484.9,165.6" fill="none" stroke="#c4471d" stroke-width="0.85" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M550.5,239.2 L483.3,293.0" fill="none" stroke="#c4471d" stroke-width="1.51" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M698.5,231.6 L488.5,298.8" fill="none" stroke="#c4471d" stroke-width="1.18" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M575.1,120.6 L476.3,289.4" fill="none" stroke="#2f5d8a" stroke-width="0.98" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M572.1,342.9 L491.4,312.7" fill="none" stroke="#2f5d8a" stroke-width="0.95" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M483.3,167.0 L550.5,220.8" fill="none" stroke="#c4471d" stroke-width="1.00" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M489.5,300.8 L556.7,247.0" fill="none" stroke="#2f5d8a" stroke-width="1.23" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M699.0,225.0 L591.0,225.0" fill="none" stroke="#c4471d" stroke-width="0.87" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M581.7,124.9 L568.4,208.5" fill="none" stroke="#2f5d8a" stroke-width="0.90" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M591.6,333.5 L578.3,249.9" fill="none" stroke="#c4471d" stroke-width="0.81" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M488.5,161.2 L698.5,228.4" fill="none" stroke="#2f5d8a" stroke-width="1.31" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M491.5,308.4 L701.5,241.2" fill="none" stroke="#c4471d" stroke-width="1.10" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M591.0,235.0 L699.0,235.0" fill="none" stroke="#c4471d" stroke-width="1.86" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M601.7,123.2 L701.4,219.0" fill="none" stroke="#2f5d8a" stroke-width="1.27" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M608.6,344.0 L708.3,248.2" fill="none" stroke="#2f5d8a" stroke-width="1.15" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M491.4,147.3 L572.1,117.1" fill="none" stroke="#2f5d8a" stroke-width="1.05" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M484.9,294.4 L583.7,125.6" fill="none" stroke="#2f5d8a" stroke-width="1.99" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M578.3,210.1 L591.6,126.5" fill="none" stroke="#2f5d8a" stroke-width="1.32" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M708.3,211.8 L608.6,116.0" fill="none" stroke="#c4471d" stroke-width="2.80" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M476.3,170.6 L575.1,339.4" fill="none" stroke="#2f5d8a" stroke-width="0.94" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M487.9,322.1 L568.6,352.3" fill="none" stroke="#2f5d8a" stroke-width="1.52" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M568.4,251.5 L581.7,335.1" fill="none" stroke="#c4471d" stroke-width="1.22" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M701.4,241.0 L601.7,336.8" fill="none" stroke="#2f5d8a" stroke-width="0.87" opacity=".75" marker-end="url(#g-blu)"/>
+<rect x="815" y="30" width="360" height="370" rx="10" fill="#fffdf8" stroke="#d8d2c4" stroke-width="1.5"/>
+<path d="M951.7,213.0 L884.5,159.2" fill="none" stroke="#c4471d" stroke-width="0.94" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1096.5,218.8 L886.5,151.6" fill="none" stroke="#c4471d" stroke-width="1.85" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M963.6,107.7 L882.9,137.9" fill="none" stroke="#c4471d" stroke-width="0.83" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M978.7,334.4 L879.9,165.6" fill="none" stroke="#2f5d8a" stroke-width="0.91" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1043.6,127.1 L885.4,142.9" fill="none" stroke="#c4471d" stroke-width="0.89" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M945.5,239.2 L878.3,293.0" fill="none" stroke="#c4471d" stroke-width="1.71" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1093.5,231.6 L883.5,298.8" fill="none" stroke="#c4471d" stroke-width="1.29" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M970.1,120.6 L871.3,289.4" fill="none" stroke="#2f5d8a" stroke-width="1.05" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M967.1,342.9 L886.4,312.7" fill="none" stroke="#2f5d8a" stroke-width="1.01" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1046.0,140.3 L877.3,292.2" fill="none" stroke="#2f5d8a" stroke-width="0.93" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1044.6,322.9 L886.4,307.1" fill="none" stroke="#c4471d" stroke-width="0.84" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M878.3,167.0 L945.5,220.8" fill="none" stroke="#c4471d" stroke-width="0.98" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M884.5,300.8 L951.7,247.0" fill="none" stroke="#2f5d8a" stroke-width="1.30" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1094.0,225.0 L986.0,225.0" fill="none" stroke="#2f5d8a" stroke-width="0.81" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M976.7,124.9 L963.4,208.5" fill="none" stroke="#2f5d8a" stroke-width="0.85" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M986.6,333.5 L973.3,249.9" fill="none" stroke="#c4471d" stroke-width="0.82" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1046.6,141.3 L976.3,211.6" fill="none" stroke="#2f5d8a" stroke-width="0.85" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1053.7,311.6 L983.4,241.3" fill="none" stroke="#c4471d" stroke-width="0.84" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M883.5,161.2 L1093.5,228.4" fill="none" stroke="#2f5d8a" stroke-width="1.70" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M886.5,308.4 L1096.5,241.2" fill="none" stroke="#c4471d" stroke-width="1.72" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M986.0,235.0 L1094.0,235.0" fill="none" stroke="#c4471d" stroke-width="2.25" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M996.7,123.2 L1096.4,219.0" fill="none" stroke="#2f5d8a" stroke-width="1.34" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1003.6,344.0 L1103.3,248.2" fill="none" stroke="#2f5d8a" stroke-width="1.58" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1069.9,151.0 L1101.1,213.5" fill="none" stroke="#2f5d8a" stroke-width="1.43" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1078.9,313.5 L1110.1,251.0" fill="none" stroke="#c4471d" stroke-width="1.04" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M886.4,147.3 L967.1,117.1" fill="none" stroke="#2f5d8a" stroke-width="1.28" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M879.9,294.4 L978.7,125.6" fill="none" stroke="#2f5d8a" stroke-width="2.08" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M973.3,210.1 L986.6,126.5" fill="none" stroke="#2f5d8a" stroke-width="1.58" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1103.3,211.8 L1003.6,116.0" fill="none" stroke="#c4471d" stroke-width="2.80" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M871.3,170.6 L970.1,339.4" fill="none" stroke="#2f5d8a" stroke-width="1.09" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M882.9,322.1 L963.6,352.3" fill="none" stroke="#2f5d8a" stroke-width="1.67" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M963.4,251.5 L976.7,335.1" fill="none" stroke="#c4471d" stroke-width="1.41" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1096.4,241.0 L996.7,336.8" fill="none" stroke="#2f5d8a" stroke-width="0.87" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M886.4,152.9 L1044.6,137.1" fill="none" stroke="#c4471d" stroke-width="1.19" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M884.0,299.7 L1052.7,147.8" fill="none" stroke="#2f5d8a" stroke-width="1.34" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M983.4,218.7 L1053.7,148.4" fill="none" stroke="#c4471d" stroke-width="1.39" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1110.1,209.0 L1078.9,146.5" fill="none" stroke="#c4471d" stroke-width="0.90" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1070.0,309.0 L1070.0,151.0" fill="none" stroke="#2f5d8a" stroke-width="1.22" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M885.4,317.1 L1043.6,332.9" fill="none" stroke="#2f5d8a" stroke-width="0.96" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M976.3,248.4 L1046.6,318.7" fill="none" stroke="#2f5d8a" stroke-width="0.90" opacity=".75" marker-end="url(#g-blu)"/>
+<path d="M1101.1,246.5 L1069.9,309.0" fill="none" stroke="#c4471d" stroke-width="1.02" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M1060.0,151.0 L1060.0,309.0" fill="none" stroke="#c4471d" stroke-width="0.97" opacity=".75" marker-end="url(#g-acc)"/>
+<path d="M784.0,215.0 L811.0,215.0" fill="none" stroke="#1c1b18" stroke-width="2" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<path d="M389.0,215.0 L416.0,215.0" fill="none" stroke="#1c1b18" stroke-width="2" stroke-linejoin="round" marker-end="url(#a-ink)"/>
+<circle cx="75" cy="150" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="75" cy="310" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="175" cy="230" r="19" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="325" cy="230" r="19" fill="#1c1b18" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="470" cy="150" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="470" cy="310" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="570" cy="230" r="19" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="720" cy="230" r="19" fill="#1c1b18" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="590" cy="105" r="19" fill="#c4471d" stroke="#c4471d" stroke-width="1.8"/>
+<circle cx="590" cy="355" r="19" fill="#c4471d" stroke="#c4471d" stroke-width="1.8"/>
+<circle cx="865" cy="150" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="865" cy="310" r="19" fill="#e3ede7" stroke="#234b3f" stroke-width="1.8"/>
+<circle cx="965" cy="230" r="19" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="1115" cy="230" r="19" fill="#1c1b18" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="985" cy="105" r="19" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="985" cy="355" r="19" fill="#fffdf8" stroke="#1c1b18" stroke-width="1.8"/>
+<circle cx="1065" cy="130" r="19" fill="#c4471d" stroke="#c4471d" stroke-width="1.8"/>
+<circle cx="1065" cy="330" r="19" fill="#c4471d" stroke="#c4471d" stroke-width="1.8"/>
+<text x="75.0" y="150.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="75.0" y="310.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="175.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="325.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">출력</text>
+<text x="205.0" y="424.0" font-family="'Noto Serif KR','Batang',serif" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">노드 4개</text>
+<text x="205.0" y="448.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="400" fill="#6b675d" text-anchor="middle" dominant-baseline="central">테스트 정확도 75%</text>
+<text x="470.0" y="150.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="470.0" y="310.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="570.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="720.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">출력</text>
+<text x="590.0" y="105.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="590.0" y="355.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="600.0" y="424.0" font-family="'Noto Serif KR','Batang',serif" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">노드 6개</text>
+<text x="600.0" y="448.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="400" fill="#6b675d" text-anchor="middle" dominant-baseline="central">테스트 정확도 95%</text>
+<text x="865.0" y="150.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="865.0" y="310.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">입력</text>
+<text x="965.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="1115.0" y="230.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">출력</text>
+<text x="985.0" y="105.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="985.0" y="355.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="1065.0" y="130.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="1065.0" y="330.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="995.0" y="424.0" font-family="'Noto Serif KR','Batang',serif" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle" dominant-baseline="central">노드 8개</text>
+<text x="995.0" y="448.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="400" fill="#6b675d" text-anchor="middle" dominant-baseline="central">테스트 정확도 95%</text>
+<text x="25.0" y="14.0" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="400" fill="#6b675d" text-anchor="start" dominant-baseline="central">주황 노드 = 이전 그림 뒤에 생긴 노드  ·  파란 선 = 양의 가중치, 주황 선 = 음의 가중치  ·  굵기 = 가중치 크기</text></g>
+</svg>

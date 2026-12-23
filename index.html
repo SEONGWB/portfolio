@@ -215,6 +215,8 @@
   .discard { padding: 18px 22px; margin-bottom: 26px; background: var(--accent-soft); border-left: 4px solid var(--accent); font-size: 15px; color: var(--ink-2); }
   .discard b { color: var(--accent); }
 
+  .sec-head .badge { font-size: 12.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 3px 12px; border-radius: 999px; white-space: nowrap; align-self: center; }
+
   /* 원칙 */
   .principles { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
   .pr { padding: 30px 0; border-bottom: 1px solid var(--rule); }
@@ -288,6 +290,7 @@
     table.t td { padding: 2px 0; border: none; }
     table.t td:first-child { margin-bottom: 4px; font-size: 16.5px; }
     table.t td + td { padding-left: 12px; border-left: 2px solid var(--rule); margin-top: 6px; }
+    td[data-k]::before { content: attr(data-k) " "; color: var(--muted); font-size: 13px; margin-right: 4px; }
     .rec { grid-template-columns: 1fr; gap: 2px; }
     .gallery { grid-template-columns: 1fr; }
     .gallery figure.fig:first-child { grid-column: auto; grid-row: auto; }
@@ -307,7 +310,8 @@
       <a href="#record"><span>02</span>이력</a>
       <a href="#rag"><span>03</span>RAG 플랫폼</a>
       <a href="#arkblock"><span>04</span>ArkBlock</a>
-      <a href="#principles"><span>05</span>일하는 원칙</a>
+      <a href="#research"><span>05</span>개인 연구</a>
+      <a href="#principles"><span>06</span>일하는 원칙</a>
     </nav>
     <div class="side-foot"><a href="https://github.com/SEONGWB" target="_blank" rel="noopener">github.com/SEONGWB</a><br><a href="mailto:tjddnjsqls1128@gmail.com">tjddnjsqls1128@gmail.com</a><br>우송대학교 컴퓨터소프트웨어학과<br>Portfolio · 2026.12</div>
   </div>
@@ -598,23 +602,23 @@
         <button>홈페이지</button>
       </div>
       <figure class="fig on">
-        <a href="assets/screens/ark-ui-editor.png"><img src="assets/screens/ark-ui-editor.png" alt="노드 편집 메인 화면" loading="lazy"></a>
+        <a href="assets/screens/ark-ui-editor.png"><img src="assets/screens/ark-ui-editor.png" alt="노드 편집 메인 화면" width="1919" height="1079" loading="lazy"></a>
         <figcaption><b>그림</b> 메인 캔버스 — 노드를 연결해 모델을 설계합니다.</figcaption>
       </figure>
       <figure class="fig">
-        <a href="assets/screens/ark-ui-code.png"><img src="assets/screens/ark-ui-code.png" alt="생성된 모델 코드 화면" loading="lazy"></a>
+        <a href="assets/screens/ark-ui-code.png"><img src="assets/screens/ark-ui-code.png" alt="생성된 모델 코드 화면" width="1919" height="1079" loading="lazy"></a>
         <figcaption><b>그림</b> 모델 코드 — 엔진이 생성한 Keras 코드</figcaption>
       </figure>
       <figure class="fig">
-        <a href="assets/screens/ark-ui-optimize.png"><img src="assets/screens/ark-ui-optimize.png" alt="모델 최적화 화면" loading="lazy"></a>
+        <a href="assets/screens/ark-ui-optimize.png"><img src="assets/screens/ark-ui-optimize.png" alt="모델 최적화 화면" width="1919" height="1078" loading="lazy"></a>
         <figcaption><b>그림</b> 최적화 — Optuna 자동 튜닝</figcaption>
       </figure>
       <figure class="fig">
-        <a href="assets/screens/ark-ui-result.png"><img src="assets/screens/ark-ui-result.png" alt="학습 결과 화면" loading="lazy"></a>
+        <a href="assets/screens/ark-ui-result.png"><img src="assets/screens/ark-ui-result.png" alt="학습 결과 화면" width="1919" height="1079" loading="lazy"></a>
         <figcaption><b>그림</b> 학습 결과 — 손실과 정확도 확인</figcaption>
       </figure>
       <figure class="fig">
-        <a href="assets/screens/ark-ui-home.png"><img src="assets/screens/ark-ui-home.png" alt="ArkBlock 홈페이지" loading="lazy"></a>
+        <a href="assets/screens/ark-ui-home.png"><img src="assets/screens/ark-ui-home.png" alt="ArkBlock 홈페이지" width="1919" height="1079" loading="lazy"></a>
         <figcaption><b>그림</b> 홈페이지 — 서비스 소개</figcaption>
       </figure>
     </div>
@@ -622,10 +626,59 @@
   </div>
 </section>
 
-<!-- ================= S-05 PRINCIPLES ================= -->
+<!-- ================= S-05 RESEARCH ================= -->
+<section class="sec" id="research">
+  <div class="wrap">
+    <div class="sec-head"><span class="code">05</span><h2>개인 연구<br>스스로 자라는 방향 그래프 신경망</h2><span class="badge">진행 중</span></div>
+    <p class="lead">신경망의 구조를 미리 정해 두지 않고, <b>학습하면서 키울 수 있을까?</b></p>
+    <div class="prose2">
+      <p>무방향 신경망(UNN)에서 출발했습니다. 그런데 같은 연결이라도 가는 방향과 오는 방향의 가중치가 다르다는 점에서, 이 모델은 무방향이 아니라 <b>순환이 있는 방향 그래프</b>에 가깝다고 보았습니다.</p>
+      <p>초점도 무방향성에서 <b>구조의 성장</b>으로 옮겼습니다. 층과 크기를 먼저 정하는 대신, 작은 그래프에서 시작해 필요한 곳에 노드를 더해 갑니다.</p>
+      <p>이론과 두 규칙은 직접 세웠고, 실험 코드(numpy)는 그 이론을 바탕으로 AI가 작성했습니다.</p>
+    </div>
+
+    <h3 class="sub-h">두 가지 규칙</h3>
+    <figure class="fig wide">
+      <a href="assets/diagrams/research-rules.svg"><img src="assets/diagrams/research-rules.svg" alt="규칙 1: 신호를 보낸 노드에는 되돌려 보내지 않는다. 규칙 2: 학습이 막히면 오차가 몰린 노드 옆에 새 노드를 붙인다" width="1200" height="440" loading="lazy"></a>
+      <figcaption><b>그림</b> 신호는 보낸 노드를 제외한 이웃에게만 전달합니다. 학습이 정체되면 오차가 가장 몰린 노드 옆에 새 노드를 붙이고, 그 직후에는 모델의 출력이 바뀌지 않게 합니다.<span class="who">이론 · 본인</span></figcaption>
+    </figure>
+
+    <h3 class="sub-h">구조가 자라는 과정</h3>
+    <figure class="fig wide">
+      <a href="assets/diagrams/research-growth.svg"><img src="assets/diagrams/research-growth.svg" alt="노드 4개에서 6개, 8개로 자라는 방향 그래프 신경망" width="1200" height="480" loading="lazy"></a>
+      <figcaption><b>그림</b> 규칙 2로 나선 분류를 학습하며 노드가 4개에서 8개로 늘어난 실제 실행 결과입니다. 두 노드를 잇는 두 화살표는 가중치가 서로 다릅니다.</figcaption>
+    </figure>
+
+    <h3 class="sub-h">초기 결과</h3>
+    <table class="t">
+      <thead><tr><th>모델</th><th>파라미터</th><th>테스트 정확도</th></tr></thead>
+      <tbody>
+        <tr><td>성장 모델<span class="s">노드 4개 → 7~12개</span></td><td data-k="파라미터">평균 65개</td><td data-k="테스트 정확도"><b>91.5%</b></td></tr>
+        <tr><td>노드 4개 고정</td><td data-k="파라미터">16개</td><td data-k="테스트 정확도">70.5%</td></tr>
+        <tr><td>DNN<span class="s">노드 수를 같게</span></td><td data-k="파라미터">평균 25개</td><td data-k="테스트 정확도">78.6%</td></tr>
+        <tr><td>DNN<span class="s">파라미터 수를 같게</span></td><td data-k="파라미터">평균 65개</td><td data-k="테스트 정확도">92.9%</td></tr>
+        <tr><td>최종 구조를 처음부터 학습</td><td data-k="파라미터">평균 65개</td><td data-k="테스트 정확도">92.3%</td></tr>
+      </tbody>
+    </table>
+    <p class="stat-note">두 바퀴 꼬인 나선 분류 · 학습 400개, 테스트 1,000개 · 시드 10개 평균 · DNN은 은닉층 1개</p>
+
+    <h3 class="sub-h">한계와 다음 단계</h3>
+    <div class="discard">크기를 미리 정하지 않아도 같은 파라미터 수의 DNN과 비슷한 수준까지 자랐습니다. 노드 수를 같게 맞추면 더 정확했지만, 이는 노드 사이의 연결이 더 많은 덕도 있습니다. <b>성장 과정 자체의 이점은 아직 입증하지 못했습니다.</b></div>
+    <table class="t">
+      <thead><tr><th>남은 과제</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><td>두 규칙 합치기</td><td>지금은 규칙마다 따로 실험했습니다. 규칙 1만 넣은 모델은 비슷한 크기의 DNN보다 정확도가 낮아, 성장 규칙과 합쳤을 때 달라지는지 확인해야 합니다.</td></tr>
+        <tr><td>한 방향 간선</td><td>새 노드를 양방향으로 잇는 대신, 간선을 한 방향씩 추가하고 제거해 파라미터를 줄입니다.</td></tr>
+        <tr><td>검증 넓히기</td><td>나선 외의 데이터에서도 같은 결과가 나오는지 확인합니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= S-06 PRINCIPLES ================= -->
 <section class="sec" id="principles">
   <div class="wrap">
-    <div class="sec-head"><span class="code">05</span><h2>일하는 원칙</h2></div>
+    <div class="sec-head"><span class="code">06</span><h2>일하는 원칙</h2></div>
     <div class="principles">
       <div class="pr"><div class="n">P-01</div><h3>확장 지점을 먼저 만든다</h3><p>요구사항은 반드시 늘어납니다. 기능을 고정된 코드로 짜기 전에, 무엇을 끼우고 뺄 수 있어야 하는지부터 정합니다.</p><div class="ev">근거 · TC/TE 작업 조립 구조, ArkBlock 생성기 상속 구조</div></div>
       <div class="pr"><div class="n">P-02</div><h3>재고 나서 고른다</h3><p>느낌으로 고르지 않습니다. 단계별 시간을 재고, 후보를 같은 기준으로 비교한 뒤 결정합니다.</p><div class="ev">근거 · 단계별 지연 측정, 임베딩·청킹·검색 비교 실험, NAS 대신 HPO 선택</div></div>
@@ -656,6 +709,8 @@
 (() => {
   const bar = document.querySelector('.progress'), top = document.querySelector('.totop');
   const links = [...document.querySelectorAll('header nav a')];
+  const nav = document.querySelector('header nav');
+  let last = -2;
   const secs = links.map(a => document.querySelector(a.getAttribute('href')));
   const onScroll = () => {
     const h = document.documentElement.scrollHeight - innerHeight;
@@ -664,7 +719,12 @@
     let cur = -1;
     secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < innerHeight * 0.3) cur = i; });
     links.forEach((a, i) => a.classList.toggle('on', i === cur));
-    if (cur >= 0) links[cur].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    // 페이지 스크롤을 건드리지 않도록 메뉴만 가로로 움직인다
+    if (cur !== last) {
+      last = cur;
+      const a = links[Math.max(cur, 0)];
+      nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    }
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 })();
